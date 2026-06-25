@@ -1,0 +1,16 @@
+{
+  "name": "council-of-claude",
+  "owner": {"name": "moiz"},
+  "metadata": {
+    "description": "Multi-model structured deliberation with convergence protocols",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "council",
+      "description": "Convene a multi-model deliberation council",
+      "source": "./",
+      "skills": ["./"]
+    }
+  ]
+}
